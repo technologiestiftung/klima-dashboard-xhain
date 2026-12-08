@@ -1,3 +1,10 @@
 {
-	"trailingSlash": true
+	"trailingSlash": true,
+	"redirects": [
+		{
+			"source": "/:path*",
+			"destination": "https://public.ark-climate.de/friedrichshain-kreuzberg/klimadashboard-xhain",
+			"permanent": true
+		}
+	]
 }
